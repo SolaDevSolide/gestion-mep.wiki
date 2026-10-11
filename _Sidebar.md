@@ -12,6 +12,7 @@
 **Installer et exploiter**
 - [Installer](Installer)
 - [Exploiter](Exploiter)
+- [Connexion Microsoft (SSO)](Connexion-Microsoft)
 
 **Contribuer**
 - [Contribuer](Contribuer)
