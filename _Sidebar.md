@@ -11,6 +11,7 @@
 
 **Installer et exploiter**
 - [Installer](Installer)
+- [Installer sans Docker](Installer-sans-Docker)
 - [Exploiter](Exploiter)
 - [Connexion Microsoft (SSO)](Connexion-Microsoft)
 
