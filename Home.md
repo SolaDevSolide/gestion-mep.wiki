@@ -12,6 +12,7 @@ Elle s'installe sur un serveur avec Docker, sans autre dépendance que PostgreSQ
 | Comprendre les étapes de vie d'une MEP | [Cycle de vie d'une MEP](Cycle-de-vie) |
 | Préparer une MEP (je suis développeur ou responsable technique) | [Préparer une MEP](Préparer-une-MEP) |
 | Conduire ou exécuter une MEP le jour J (je suis pilote ou opérateur) | [Exécuter une MEP](Exécuter-une-MEP) |
+| Annoncer une MEP, faire la demande de MEP, envoyer le compte rendu (textes à copier) | [Modèles de texte](Modèles-de-texte) |
 | Gérer les comptes, les équipes et les paramètres (je suis administrateur) | [Administrer](Administrer) |
 | Installer l'application sur un serveur | [Installer](Installer), ou [sans Docker](Installer-sans-Docker) (Linux ou Windows) |
 | Mettre à jour, sauvegarder, restaurer, tout administrer en ligne de commande (comptes, équipes, systèmes, critères, résolutions types, réglages, journal, export des MEP) | [Exploiter](Exploiter) |

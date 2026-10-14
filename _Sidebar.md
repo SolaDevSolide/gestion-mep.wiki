@@ -7,6 +7,7 @@
 **Utiliser**
 - [Préparer une MEP](Préparer-une-MEP)
 - [Exécuter une MEP](Exécuter-une-MEP)
+- [Modèles de texte](Modèles-de-texte)
 - [Administrer](Administrer)
 
 **Installer et exploiter**
