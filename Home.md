@@ -12,9 +12,9 @@ Elle s'installe sur un serveur avec Docker, sans autre dépendance que PostgreSQ
 | Comprendre les étapes de vie d'une MEP | [Cycle de vie d'une MEP](Cycle-de-vie) |
 | Préparer une MEP (je suis développeur ou responsable technique) | [Préparer une MEP](Préparer-une-MEP) |
 | Conduire ou exécuter une MEP le jour J (je suis pilote ou opérateur) | [Exécuter une MEP](Exécuter-une-MEP) |
-| Gérer les comptes et les paramètres (je suis administrateur) | [Administrer](Administrer) |
+| Gérer les comptes, les équipes et les paramètres (je suis administrateur) | [Administrer](Administrer) |
 | Installer l'application sur un serveur | [Installer](Installer), ou [sans Docker](Installer-sans-Docker) (Linux ou Windows) |
-| Mettre à jour, sauvegarder, restaurer, tout administrer en ligne de commande (comptes, systèmes, critères, résolutions types, réglages, journal, export des MEP) | [Exploiter](Exploiter) |
+| Mettre à jour, sauvegarder, restaurer, tout administrer en ligne de commande (comptes, équipes, systèmes, critères, résolutions types, réglages, journal, export des MEP) | [Exploiter](Exploiter) |
 | Savoir qui a le droit de faire quoi | [Droits par rôle](Droits) |
 | Trouver le sens d'un mot | [Glossaire](Glossaire) |
 | Résoudre un problème | [FAQ et dépannage](FAQ-et-dépannage) |
