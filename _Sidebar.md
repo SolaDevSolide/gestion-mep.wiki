@@ -10,6 +10,7 @@
 - [Suivre une MEP](Suivre-une-MEP)
 - [Modèles de texte](Modèles-de-texte)
 - [Administrer](Administrer)
+- [API externes](API-externes)
 
 **Installer et exploiter**
 - [Installer](Installer)
