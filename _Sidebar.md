@@ -15,6 +15,7 @@
 - [Installer](Installer)
 - [Installer sans Docker](Installer-sans-Docker)
 - [Exploiter](Exploiter)
+- [Ligne de commande](Ligne-de-commande)
 - [Connexion Microsoft (SSO)](Connexion-Microsoft)
 
 **Contribuer**
