@@ -11,6 +11,7 @@
 - [Modèles de texte](Modèles-de-texte)
 - [Administrer](Administrer)
 - [API externes](API-externes)
+- [Liaison avec Noosphere](Liaison-Noosphere)
 
 **Installer et exploiter**
 - [Installer](Installer)
