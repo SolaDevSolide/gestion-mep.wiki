@@ -24,6 +24,7 @@
 - [Contribuer](Contribuer)
 - [Architecture](Architecture)
 - [API](API)
+- [Jetons d'accès à l'API](Jetons-d-accès)
 
 **Référence**
 - [Droits par rôle](Droits)
